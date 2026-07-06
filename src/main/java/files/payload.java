@@ -51,4 +51,14 @@ public class payload {
                 "}\r\n" +
                 "";
     }
+
+    public static String AddBook() {
+        String addBookPayload = "{\n" +
+                "  \"name\": \"Learn Appium Automation with Java\",\n" +
+                "  \"isbn\": \"bczd\",\n" +
+                "  \"aisle\": \"2270\",\n" +
+                "  \"author\": \"John foe\"\n" +
+                "}";
+        return addBookPayload;
+    }
 }
