@@ -52,11 +52,11 @@ public class payload {
                 "";
     }
 
-    public static String AddBook() {
+    public static String AddBook(String aisle, String isbn) {
         String addBookPayload = "{\n" +
                 "  \"name\": \"Learn Appium Automation with Java\",\n" +
-                "  \"isbn\": \"bczd\",\n" +
-                "  \"aisle\": \"2270\",\n" +
+                "  \"isbn\": \""+isbn+"\",\n" +
+                "  \"aisle\": \""+aisle+"\",\n" +
                 "  \"author\": \"John foe\"\n" +
                 "}";
         return addBookPayload;
